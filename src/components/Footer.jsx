@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import logoImage from "../assets/img/logo/footer-logo.png";
+const logoImage = "/assets/img/logo/al-khalid-foundation-footer-logo.png";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();

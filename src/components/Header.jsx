@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router-dom';
 import { useState } from 'react';
-import logoImage from '../assets/img/logo/logoo.png';
+const logoImage = '/assets/img/logo/al-khalid-foundation-logo.png';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
