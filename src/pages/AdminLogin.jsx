@@ -39,7 +39,7 @@ const AdminLogin = () => {
 
   return (
     <main>
-      <SEO title="Admin Login | Al-Khalid Trust Pakistan" />
+      <SEO title="Admin Login | Al-Khalid Foundation Pakistan" />
       <section className="section-padding30 bg-gray-50 min-h-[70vh] flex items-center px-4">
         <div className="container-custom">
           <div className="max-w-md mx-auto bg-white rounded-lg shadow-md p-6 sm:p-8">

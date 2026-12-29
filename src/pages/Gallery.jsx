@@ -179,8 +179,8 @@ const Gallery = () => {
   return (
     <main>
       <SEO
-        title="Gallery | Al-Khalid Trust Pakistan"
-        description="View photos and videos from Al-Khalid Trust Pakistan's welfare activities, food distribution programs, community support initiatives, and Ramzan activities."
+        title="Gallery | Al-Khalid Foundation Pakistan"
+        description="View photos and videos from Al-Khalid Foundation Pakistan's welfare activities, food distribution programs, community support initiatives, and Ramzan activities."
         keywords="gallery, photos, videos, activities, food distribution, Ramzan, community support, charity work"
       />
       {/* Hero Banner */}

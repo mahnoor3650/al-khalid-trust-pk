@@ -1,4 +1,4 @@
-# SEO Setup Guide for Al-Khalid Trust Pakistan
+# SEO Setup Guide for Al-Khalid Foundation Pakistan
 
 ## ✅ What Has Been Added
 
@@ -88,7 +88,7 @@ Consider adding JSON-LD structured data for:
 ## 🎯 Keywords to Target
 
 Your site is optimized for:
-- Al-Khalid Trust Pakistan
+- Al-Khalid Foundation Pakistan
 - charity Pakistan
 - welfare organization Rawalpindi
 - food distribution Pakistan

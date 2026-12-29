@@ -17,11 +17,11 @@ const Footer = () => {
                 <Link to="/" className="flex items-center gap-3">
                   <img
                     src={logoImage}
-                    alt="Al-Khalid Trust Pakistan"
+                    alt="Al-Khalid Foundation Pakistan"
                     className="h-15 w-auto"
                   />
                   <span className="text-xl lg:text-2xl font-bold text-white">
-                    Al-Khalid Trust Pakistan
+                    Al-Khalid Foundation Pakistan
                   </span>
                 </Link>
               </div>
@@ -92,7 +92,7 @@ const Footer = () => {
         <div className="container-custom">
           <div className="flex justify-center items-center py-6">
             <div className="footer-copy-right text-gray-400 text-sm text-center">
-              <p>Copyright &copy; {currentYear} Al-Khalid Trust Pakistan. All rights reserved.</p>
+              <p>Copyright &copy; {currentYear} Al-Khalid Foundation Pakistan. All rights reserved.</p>
             </div>
           </div>
         </div>

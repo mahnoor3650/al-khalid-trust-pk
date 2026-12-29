@@ -6,8 +6,8 @@ const Programs = () => {
   return (
     <main>
       <SEO
-        title="Our Programs | Al-Khalid Trust Pakistan"
-        description="Explore Al-Khalid Trust Pakistan's welfare programs: food distribution, monthly grocery support, business setup for widows, water bore drilling, and Ramzan initiatives."
+        title="Our Programs | Al-Khalid Foundation Pakistan"
+        description="Explore Al-Khalid Foundation Pakistan's welfare programs: food distribution, monthly grocery support, business setup for widows, water bore drilling, and Ramzan initiatives."
         keywords="programs, food distribution, monthly grocery, business setup, water projects, Ramzan, welfare programs, charity"
       />
       {/* Hero Banner */}

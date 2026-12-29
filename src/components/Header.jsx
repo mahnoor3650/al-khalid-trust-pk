@@ -76,11 +76,11 @@ const Header = () => {
                 <Link to="/" className="flex items-center gap-3">
                   <img
                     src={logoImage}
-                    alt="Al-Khalid Trust Pakistan"
+                    alt="Al-Khalid Foundation Pakistan"
                     className="h-15 w-auto"
                   />
                   <span className="text-xl lg:text-2xl font-bold text-heading">
-                    Al-Khalid Trust Pakistan
+                    Al-Khalid Foundation Pakistan
                   </span>
                 </Link>
               </div>
@@ -196,11 +196,11 @@ const Header = () => {
                 <div className="flex items-center gap-3">
                   <img
                     src={logoImage}
-                    alt="Al-Khalid Trust Pakistan"
+                    alt="Al-Khalid Foundation Pakistan"
                     className="h-10 w-auto"
                   />
                   <span className="text-lg font-bold text-heading">
-                    Al-Khalid Trust Pakistan
+                    Al-Khalid Foundation Pakistan
                   </span>
                 </div>
                 <button

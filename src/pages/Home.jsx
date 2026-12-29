@@ -6,9 +6,9 @@ const Home = () => {
   return (
     <main>
       <SEO
-        title="Al-Khalid Trust Pakistan | Supporting Poor, Needy & Widows"
-        description="Al-Khalid Trust Pakistan - Established 20 March 2020. Supporting poor, needy individuals and widows through food distribution, monthly grocery support, business setup, and water projects in Rawalpindi, Pakistan."
-        keywords="Al-Khalid Trust Pakistan, charity, welfare, food distribution, Ramzan, donation, Rawalpindi, Pakistan, poor support, widows support, water projects, business setup"
+        title="Al-Khalid Foundation Pakistan | Supporting Poor, Needy & Widows"
+        description="Al-Khalid Foundation Pakistan - Established 20 March 2020. Supporting poor, needy individuals and widows through food distribution, monthly grocery support, business setup, and water projects in Rawalpindi, Pakistan."
+        keywords="Al-Khalid Foundation Pakistan, charity, welfare, food distribution, Ramzan, donation, Rawalpindi, Pakistan, poor support, widows support, water projects, business setup"
       />
       {/* Hero Slider */}
       <section
@@ -24,7 +24,7 @@ const Home = () => {
                 <br /> & Widows in Pakistan
               </h1>
               <p className="text-lg lg:text-xl mb-8 text-gray-100">
-                Al-Khalid Trust Pakistan - Providing sustainable and immediate
+                Al-Khalid Foundation Pakistan - Providing sustainable and immediate
                 relief through food distribution, monthly grocery support,
                 business setup assistance, and water projects.
               </p>
@@ -244,21 +244,21 @@ const Home = () => {
             <div>
               <div className="mb-8">
                 <span className="text-theme-primary font-semibold uppercase tracking-wide mb-4 block">
-                  About Al-Khalid Trust
+                  About Al-Khalid Foundation
                 </span>
                 <h2 className="text-3xl lg:text-4xl font-bold text-heading mb-6">
                   Supporting Poor, Needy & Widows Since 2020
                 </h2>
               </div>
               <p className="text-body mb-4 text-lg">
-                Al-Khalid Trust Pakistan was established on 20 March 2020 with
+                Al-Khalid Foundation Pakistan was established on 20 March 2020 with
                 the primary aim of supporting poor, needy individuals and widows
                 through sustainable and immediate relief initiatives. We are
                 committed to making a meaningful difference in the lives of
                 those who need it most.
               </p>
               <p className="text-body mb-8 text-lg">
-                Our trust focuses on providing food distribution, monthly
+                Our foundation focuses on providing food distribution, monthly
                 grocery support, business setup assistance, and water projects
                 to empower communities and enable dignified livelihoods.
               </p>

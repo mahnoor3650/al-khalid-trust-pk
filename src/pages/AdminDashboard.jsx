@@ -130,7 +130,7 @@ const AdminDashboard = () => {
 
   return (
     <main>
-      <SEO title="Admin Dashboard | Al-Khalid Trust Pakistan" />
+      <SEO title="Admin Dashboard | Al-Khalid Foundation Pakistan" />
       <section className="section-padding30 bg-gray-50 min-h-[70vh]">
         <div className="container-custom">
           <div className="flex items-center justify-between gap-3 mb-6 sm:mb-8">

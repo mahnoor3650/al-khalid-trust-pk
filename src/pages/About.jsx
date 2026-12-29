@@ -5,9 +5,9 @@ const About = () => {
   return (
     <main>
       <SEO
-        title="About Us | Al-Khalid Trust Pakistan"
-        description="Learn about Al-Khalid Trust Pakistan, founded by Khalid Nazir Hashmi on 20 March 2020. Our vision, mission, and commitment to supporting poor, needy individuals and widows in Pakistan."
-        keywords="Al-Khalid Trust Pakistan, about us, founder, Khalid Nazir Hashmi, charity organization, welfare trust, Pakistan"
+        title="About Us | Al-Khalid Foundation Pakistan"
+        description="Learn about Al-Khalid Foundation Pakistan, founded by Khalid Nazir Hashmi on 20 March 2020. Our vision, mission, and commitment to supporting poor, needy individuals and widows in Pakistan."
+        keywords="Al-Khalid Foundation Pakistan, about us, founder, Khalid Nazir Hashmi, charity organization, welfare foundation, Pakistan"
       />
       {/* Hero Banner */}
       <section
@@ -37,15 +37,15 @@ const About = () => {
                   Our Story
                 </span>
                 <h2 className="text-3xl lg:text-4xl font-bold text-heading mb-6">
-                  About Al-Khalid Trust
+                  About Al-Khalid Foundation
                 </h2>
               </div>
               <div className="space-y-4 text-lg text-body">
                 <p>
-                  Founded on <strong>20 March 2020</strong>, our trust is a
+                  Founded on <strong>20 March 2020</strong>, our foundation is a
                   non-profit welfare organization established with the purpose
                   of serving humanity and supporting poor, needy, and
-                  underprivileged individuals. Since its inception, the trust
+                  underprivileged individuals. Since its inception, the foundation
                   has remained committed to alleviating poverty, reducing
                   hunger, and improving the living conditions of vulnerable
                   communities.
@@ -53,7 +53,7 @@ const About = () => {
                 <p>
                   We believe that meaningful social welfare requires both
                   immediate relief and long-term empowerment. Guided by this
-                  belief, our trust actively works to provide essential support
+                  belief, our foundation actively works to provide essential support
                   to those facing financial hardship, while also creating
                   opportunities that promote dignity, self-reliance, and
                   sustainability.
@@ -67,7 +67,7 @@ const About = () => {
                   them to become financially independent.
                 </p>
                 <p>
-                  In addition, the trust addresses critical community challenges
+                  In addition, the foundation addresses critical community challenges
                   such as water scarcity by arranging bore drilling projects in
                   areas where access to clean water is limited. During the holy
                   month of Ramzan, we organize Ramzan Rashan packages and Iftar
@@ -93,7 +93,7 @@ const About = () => {
               <div className="relative z-0">
                 <img
                   src="/assets/img/gallery/case11.jpeg"
-                  alt="About Al-Khalid Trust"
+                  alt="About Al-Khalid Foundation"
                   className="rounded-lg shadow-xl w-150"
                 />
               </div>
@@ -152,16 +152,16 @@ const About = () => {
             <div>
               <div className="space-y-5 text-lg text-body">
                 <p>
-                  The trust was founded by{" "}
+                  The foundation was founded by{" "}
                   <strong className="text-heading">Khalid Nazir Hashmi</strong>,
                   whose vision and dedication to social welfare laid the
-                  foundation for this organization. Driven by compassion and a
+                  groundwork for this organization. Driven by compassion and a
                   strong sense of responsibility towards society, he established
-                  the trust to provide structured, transparent, and impactful
+                  the foundation to provide structured, transparent, and impactful
                   support to those in need.
                 </p>
                 <p>
-                  Since establishing the trust on{" "}
+                  Since establishing the foundation on{" "}
                   <strong className="text-heading">20 March 2020</strong>,
                   Khalid Nazir Hashmi has been actively involved in guiding and
                   overseeing its welfare initiatives. His focus has consistently
@@ -170,7 +170,7 @@ const About = () => {
                   integrity and sincerity.
                 </p>
                 <p>
-                  Under his leadership, the trust continues to serve as a
+                  Under his leadership, the foundation continues to serve as a
                   reliable platform for charitable work, encouraging collective
                   effort and community participation to bring meaningful and
                   lasting change to society.

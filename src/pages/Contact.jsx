@@ -52,9 +52,9 @@ const Contact = () => {
   return (
     <main>
       <SEO
-        title="Contact & Donate | Al-Khalid Trust Pakistan"
-        description="Contact Al-Khalid Trust Pakistan in Rawalpindi. Donate via bank transfer or EasyPaisa. Support our welfare programs for poor, needy individuals and widows."
-        keywords="contact, donate, Al-Khalid Trust Pakistan, bank account, EasyPaisa, donation, Rawalpindi, charity"
+        title="Contact & Donate | Al-Khalid Foundation Pakistan"
+        description="Contact Al-Khalid Foundation Pakistan in Rawalpindi. Donate via bank transfer or EasyPaisa. Support our welfare programs for poor, needy individuals and widows."
+        keywords="contact, donate, Al-Khalid Foundation Pakistan, bank account, EasyPaisa, donation, Rawalpindi, charity"
       />
       {/* Hero Banner */}
       <section
@@ -79,7 +79,7 @@ const Contact = () => {
               Make a Donation
             </h2>
             <p className="text-base sm:text-lg text-body mb-6 sm:mb-8">
-              Support Al-Khalid Trust Pakistan's welfare programs. Your
+              Support Al-Khalid Foundation Pakistan's welfare programs. Your
               donations help us provide food, monthly grocery support, business
               setup assistance, and water projects to poor, needy individuals
               and widows.
@@ -237,7 +237,7 @@ const Contact = () => {
                 </span>
                 <div className="min-w-0">
                   <h3 className="text-lg sm:text-xl font-semibold text-heading mb-2">
-                    Al-Khalid Trust Pakistan
+                    Al-Khalid Foundation Pakistan
                   </h3>
                   <p className="text-body text-sm sm:text-base break-words">
                     Shop No. 8, Railway Scheme No. 7, Railway Workshop Road,

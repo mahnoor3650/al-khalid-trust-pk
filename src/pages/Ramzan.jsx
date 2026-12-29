@@ -5,8 +5,8 @@ const Ramzan = () => {
   return (
     <main>
       <SEO
-        title="Ramzan Initiatives | Al-Khalid Trust Pakistan"
-        description="Al-Khalid Trust Pakistan's Ramzan programs: Rashan packages and Iftar dinners for fasting families. Supporting communities during the holy month of Ramadan."
+        title="Ramzan Initiatives | Al-Khalid Foundation Pakistan"
+        description="Al-Khalid Foundation Pakistan's Ramzan programs: Rashan packages and Iftar dinners for fasting families. Supporting communities during the holy month of Ramadan."
         keywords="Ramzan, Ramadan, Rashan, Iftar, food distribution, holy month, charity, Pakistan"
       />
       {/* Hero Banner */}
@@ -92,7 +92,7 @@ const Ramzan = () => {
               </div>
               <div className="space-y-4 text-lg text-body mb-8">
                 <p>
-                  During Ramzan, Al-Khalid Trust Pakistan intensifies its
+                  During Ramzan, Al-Khalid Foundation Pakistan intensifies its
                   efforts to support fasting families who struggle to meet their
                   basic needs. Our Ramzan initiatives focus on providing
                   immediate relief through food packages and community Iftar

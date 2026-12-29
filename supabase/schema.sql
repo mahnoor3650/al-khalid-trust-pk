@@ -1,4 +1,4 @@
--- Al-Khalid Trust: Admin Gallery Upload setup
+-- Al-Khalid Foundation: Admin Gallery Upload setup
 -- Run this in your Supabase project's SQL Editor (Project -> SQL Editor -> New query).
 
 -- 1. Storage bucket for uploaded images/videos (public read, so the gallery page can display them)

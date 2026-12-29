@@ -48,7 +48,7 @@ const BlogDetails = () => {
                       Our recent food distribution drive reached over 500 families in need, providing essential supplies and bringing hope to struggling communities across Pakistan. The initiative, which took place in multiple locations, demonstrated the power of community support and collective action.
                     </p>
                     <p>
-                      Volunteers from Al-Khalid Trust Pakistan worked tirelessly to ensure that food packages containing rice, flour, cooking oil, sugar, tea, and other essential items reached the most vulnerable families. Each package was carefully prepared to provide sufficient nutrition for a family for at least one month.
+                      Volunteers from Al-Khalid Foundation Pakistan worked tirelessly to ensure that food packages containing rice, flour, cooking oil, sugar, tea, and other essential items reached the most vulnerable families. Each package was carefully prepared to provide sufficient nutrition for a family for at least one month.
                     </p>
                     <p>
                       The success of this drive would not have been possible without the generous contributions of our donors and the dedication of our volunteers. We are committed to continuing these efforts and expanding our reach to help even more families in need.

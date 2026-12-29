@@ -39,9 +39,9 @@ const ProgramDetails = () => {
   return (
     <main>
       <SEO
-        title={`${program.title} | Al-Khalid Trust Pakistan`}
+        title={`${program.title} | Al-Khalid Foundation Pakistan`}
         description={program.shortDescription || program.fullDescription.substring(0, 160)}
-        keywords={`${program.title}, ${program.shortTitle}, welfare program, charity, Al-Khalid Trust Pakistan`}
+        keywords={`${program.title}, ${program.shortTitle}, welfare program, charity, Al-Khalid Foundation Pakistan`}
       />
       {/* Hero Banner */}
       <section

@@ -3,9 +3,9 @@ import { useLocation } from 'react-router-dom';
 import { SITE_URL } from '../config/siteConfig';
 
 const SEO = ({ 
-  title = 'Al-Khalid Trust Pakistan | Supporting Poor, Needy & Widows',
-  description = 'Al-Khalid Trust Pakistan - Established 20 March 2020. Supporting poor, needy individuals and widows through food distribution, monthly grocery support, business setup, and water projects.',
-  keywords = 'Al-Khalid Trust Pakistan, charity, welfare, food distribution, Ramzan, donation, Rawalpindi, Pakistan, poor support, widows support',
+  title = 'Al-Khalid Foundation Pakistan | Supporting Poor, Needy & Widows',
+  description = 'Al-Khalid Foundation Pakistan - Established 20 March 2020. Supporting poor, needy individuals and widows through food distribution, monthly grocery support, business setup, and water projects.',
+  keywords = 'Al-Khalid Foundation Pakistan, charity, welfare, food distribution, Ramzan, donation, Rawalpindi, Pakistan, poor support, widows support',
   image = '/assets/img/logo/logoo.png',
   type = 'website'
 }) => {
@@ -31,7 +31,7 @@ const SEO = ({
     // Basic meta tags
     updateMetaTag('description', description);
     updateMetaTag('keywords', keywords);
-    updateMetaTag('author', 'Al-Khalid Trust Pakistan');
+    updateMetaTag('author', 'Al-Khalid Foundation Pakistan');
     updateMetaTag('robots', 'index, follow');
     updateMetaTag('language', 'English');
     updateMetaTag('revisit-after', '7 days');
@@ -42,7 +42,7 @@ const SEO = ({
     updateMetaTag('og:image', `${SITE_URL}${image}`, true);
     updateMetaTag('og:url', `${SITE_URL}${location.pathname}`, true);
     updateMetaTag('og:type', type, true);
-    updateMetaTag('og:site_name', 'Al-Khalid Trust Pakistan', true);
+    updateMetaTag('og:site_name', 'Al-Khalid Foundation Pakistan', true);
     updateMetaTag('og:locale', 'en_US', true);
 
     // Twitter Card tags
